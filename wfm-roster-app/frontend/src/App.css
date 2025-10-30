@@ -1,0 +1,148 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f7fa;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F4E78;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #163d5c;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.MuiPaper-root {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Input styling */
+.MuiTextField-root {
+  background-color: white;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 8px;
+}
+
+/* Button hover effects */
+.MuiButton-contained {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.MuiButton-contained:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(31, 78, 120, 0.3);
+}
+
+/* Table styling */
+.MuiTableCell-head {
+  background-color: #1F4E78 !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.MuiTableRow-root:hover {
+  background-color: #f0f0f0;
+}
+
+/* Alert styling */
+.MuiAlert-root {
+  border-radius: 8px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Card styling */
+.MuiCard-root {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.MuiCard-root:hover {
+  box-shadow: 0 12px 24px rgba(31, 78, 120, 0.15);
+}
+
+/* AppBar styling */
+.MuiAppBar-root {
+  box-shadow: 0 4px 12px rgba(31, 78, 120, 0.2);
+}
+
+/* File input styling */
+#file-input {
+  display: none;
+}
+
+label[for="file-input"] {
+  display: block;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+label[for="file-input"]:hover {
+  transform: scale(1.05);
+}
+
+/* Loading animation */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.MuiCircularProgress-root {
+  animation: spin 1s linear infinite;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .MuiContainer-root {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .MuiPaper-root {
+    padding: 16px !important;
+  }
+
+  .MuiTypography-h6 {
+    font-size: 1.1rem;
+  }
+}
